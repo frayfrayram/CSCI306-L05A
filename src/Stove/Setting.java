@@ -1,15 +1,18 @@
 package Stove;
 
+/**
+ * Burner settings, has to string
+ */
 enum Setting {
-	OFF ("Off"), LOW ("Low"), MEDIUM ("Medium"), HIGH ("High");
-	private String value;
-	
-	
+	OFF ("---"), LOW ("--+"), MEDIUM ("-++"), HIGH ("+++");
+	private final String value;
+
+
 	Setting (String aValue){
 		value = aValue;
 	}
-	
+
 	public String toString() {
-		return value;
+		return "["+value+"]";
 	}
 }
