@@ -9,13 +9,13 @@ public class burner {
 	public final static int TIME_DURATION = 2;
 	// initialize all our class variables
 	
-	
 	public burner () {
 		myTemperature = Temperature.COLD;
 		mySetting = Setting.OFF;
 		// constructor for burner
 	}
 	
+
 	// had to look up a switch statement, so this might be whack idk :)
 	public void plusButton(Setting mySetting) {
 		switch(mySetting) {
@@ -60,6 +60,24 @@ public class burner {
 		}
 	}
 	
+	
+	public void updateTemperature() {
+		timer -= 1;
+		switch(myTemperature) {
+			case BLAZING: myTemperature = Temperature.HOT;
+				break;
+			case HOT: myTemperature = Temperature.WARM;
+				break;
+			case WARM: myTemperature = Temperature.COLD;
+				break;
+			case COLD: break;
+		}
+	}
+	
+	
+	public void display() {
+		
+	}
 	
 	
 }
